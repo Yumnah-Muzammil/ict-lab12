@@ -1,1 +1,2 @@
 Git is a distributed version control system that track changes to files.
+Git lats many developers work on same project saftely.
