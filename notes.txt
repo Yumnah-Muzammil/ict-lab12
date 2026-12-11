@@ -1,3 +1,4 @@
 Git is a distributed version control system that track changes to files.
 Git lats many developers work on same project saftely.
 login form: user can enter a name and password.
+Summary: Git tracks changes and GitHub shares them online.
